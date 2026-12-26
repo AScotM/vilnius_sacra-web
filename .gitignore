@@ -1,0 +1,5 @@
+/bin/
+/public/data/*.json
+/public/data/.*.lock
+/public/data/.*.tmp.*
+/public/data/.*.new
